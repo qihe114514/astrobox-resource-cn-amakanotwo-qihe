@@ -39,9 +39,13 @@
   "downloads": {
     "xmrw5": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-红米手表5-release-3.4.0.rpk",
-      "versionCode": 301,
+      "file_name": "downloads/甜蜜女友2-红米手表5-6共用-release-3.4.0.rpk",
+      "versionCode": 303,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -62,9 +66,13 @@
     },
     "xmrw5xring": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-红米手表5-release-3.4.0.rpk",
-      "versionCode": 301,
+      "file_name": "downloads/甜蜜女友2-红米手表5-6共用-release-3.4.0.rpk",
+      "versionCode": 303,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -85,9 +93,13 @@
     },
     "xmrw6": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-红米手表6-release-3.4.0.rpk",
-      "versionCode": 302,
+      "file_name": "downloads/甜蜜女友2-红米手表5-6共用-release-3.4.0.rpk",
+      "versionCode": 303,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -109,8 +121,12 @@
     "xmws5": {
       "version": "3.4.0",
       "file_name": "downloads/甜蜜女友2-小米手表S5-release-3.4.0.rpk",
-      "versionCode": 305,
+      "versionCode": 306,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -131,9 +147,13 @@
     },
     "xmws4": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S4-release-3.4.0.rpk",
-      "versionCode": 304,
+      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
+      "versionCode": 305,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -154,9 +174,13 @@
     },
     "xmws4xring": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S4-release-3.4.0.rpk",
-      "versionCode": 304,
+      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
+      "versionCode": 305,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -177,9 +201,13 @@
     },
     "xmws441": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S4-release-3.4.0.rpk",
-      "versionCode": 304,
+      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
+      "versionCode": 305,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -200,9 +228,13 @@
     },
     "xmws3": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S3-release-3.4.0.rpk",
-      "versionCode": 303,
+      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
+      "versionCode": 305,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -224,8 +256,12 @@
     "xmb9": {
       "version": "3.4.0",
       "file_name": "downloads/甜蜜女友2-小米手环9-release-3.4.0.rpk",
-      "versionCode": 296,
+      "versionCode": 297,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -246,9 +282,13 @@
     },
     "xmb9p": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环9Pro-release-3.4.0.rpk",
-      "versionCode": 297,
+      "file_name": "downloads/甜蜜女友2-小米手环9Pro-10Pro共用-release-3.4.0.rpk",
+      "versionCode": 300,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -269,9 +309,13 @@
     },
     "xmb10p": {
       "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环10Pro-release-3.4.0.rpk",
-      "versionCode": 299,
+      "file_name": "downloads/甜蜜女友2-小米手环9Pro-10Pro共用-release-3.4.0.rpk",
+      "versionCode": 300,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -293,8 +337,12 @@
     "xmb10nfc": {
       "version": "3.4.0",
       "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.0.rpk",
-      "versionCode": 298,
+      "versionCode": 299,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -316,8 +364,12 @@
     "xmb10": {
       "version": "3.4.0",
       "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.0.rpk",
-      "versionCode": 298,
+      "versionCode": 299,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -339,8 +391,12 @@
     "xmb11nfc": {
       "version": "3.4.0",
       "file_name": "downloads/甜蜜女友2-小米手环11-release-3.4.0.rpk",
-      "versionCode": 300,
+      "versionCode": 301,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -362,8 +418,12 @@
     "xmb11": {
       "version": "3.4.0",
       "file_name": "downloads/甜蜜女友2-小米手环11-release-3.4.0.rpk",
-      "versionCode": 300,
+      "versionCode": 301,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
@@ -385,8 +445,12 @@
     "xmws541": {
       "version": "3.4.0",
       "file_name": "downloads/甜蜜女友2-小米手表S5-release-3.4.0.rpk",
-      "versionCode": 305,
+      "versionCode": 306,
       "updatelogs": [
+        {
+          "version": "3.4.0",
+          "content": "修复自动跳过部分剧情的问题"
+        },
         {
           "version": "3.3.1",
           "content": "1.尝试优化选择好感度时的闪退问题\n2.修复了Pro系列返回按钮触摸范围过小的问题"
