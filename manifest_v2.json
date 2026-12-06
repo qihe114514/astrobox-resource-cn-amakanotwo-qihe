@@ -38,10 +38,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-红米手表5-6共用-release-3.4.0.rpk",
-      "versionCode": 303,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-红米手表5-release-3.4.1.rpk",
+      "versionCode": 323,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -65,10 +69,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-红米手表5-6共用-release-3.4.0.rpk",
-      "versionCode": 303,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-红米手表5-release-3.4.1.rpk",
+      "versionCode": 323,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -92,10 +100,14 @@
       ]
     },
     "xmrw6": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-红米手表5-6共用-release-3.4.0.rpk",
-      "versionCode": 303,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-红米手表5-release-3.4.1.rpk",
+      "versionCode": 323,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -119,10 +131,14 @@
       ]
     },
     "xmws5": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S5-release-3.4.0.rpk",
-      "versionCode": 306,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手表S5-release-3.4.1.rpk",
+      "versionCode": 327,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -146,10 +162,14 @@
       ]
     },
     "xmws4": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
-      "versionCode": 305,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手表S4-release-3.4.1.rpk",
+      "versionCode": 326,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -173,10 +193,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
-      "versionCode": 305,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手表S4-release-3.4.1.rpk",
+      "versionCode": 326,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -200,10 +224,14 @@
       ]
     },
     "xmws441": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
-      "versionCode": 305,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手表S4-release-3.4.1.rpk",
+      "versionCode": 326,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -227,10 +255,14 @@
       ]
     },
     "xmws3": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S3-S4共用-release-3.4.0.rpk",
-      "versionCode": 305,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手表S4-release-3.4.1.rpk",
+      "versionCode": 326,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -254,10 +286,14 @@
       ]
     },
     "xmb9": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环9-release-3.4.0.rpk",
-      "versionCode": 297,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手环9-release-3.4.1.rpk",
+      "versionCode": 318,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -281,10 +317,14 @@
       ]
     },
     "xmb9p": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环9Pro-10Pro共用-release-3.4.0.rpk",
-      "versionCode": 300,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手环9Pro-release-3.4.1.rpk",
+      "versionCode": 319,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -308,10 +348,14 @@
       ]
     },
     "xmb10p": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环9Pro-10Pro共用-release-3.4.0.rpk",
-      "versionCode": 300,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手环10Pro-release-3.4.1.rpk",
+      "versionCode": 321,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -335,10 +379,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.0.rpk",
-      "versionCode": 299,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.1.rpk",
+      "versionCode": 320,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -362,10 +410,14 @@
       ]
     },
     "xmb10": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.0.rpk",
-      "versionCode": 299,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.1.rpk",
+      "versionCode": 320,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -389,10 +441,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环11-release-3.4.0.rpk",
-      "versionCode": 301,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.1.rpk",
+      "versionCode": 320,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -416,10 +472,14 @@
       ]
     },
     "xmb11": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手环11-release-3.4.0.rpk",
-      "versionCode": 301,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手环10-release-3.4.1.rpk",
+      "versionCode": 320,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
@@ -443,10 +503,14 @@
       ]
     },
     "xmws541": {
-      "version": "3.4.0",
-      "file_name": "downloads/甜蜜女友2-小米手表S5-release-3.4.0.rpk",
-      "versionCode": 306,
+      "version": "3.4.1",
+      "file_name": "downloads/甜蜜女友2-小米手表S5-release-3.4.1.rpk",
+      "versionCode": 327,
       "updatelogs": [
+        {
+          "version": "3.4.1",
+          "content": "脱敏"
+        },
         {
           "version": "3.4.0",
           "content": "修复自动跳过部分剧情的问题"
